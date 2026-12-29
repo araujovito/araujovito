@@ -46,21 +46,19 @@ Recebe pedidos via webhooks assinados (HMAC), persiste eventos com idempotência
 
 - [Modelo de ameaças](https://github.com/araujovito/hub-integracoes/blob/main/docs/modelo-de-ameacas.md) · [Decisões técnicas](https://github.com/araujovito/hub-integracoes/blob/main/docs/decisoes.md) · [CI](https://github.com/araujovito/hub-integracoes/actions)
 
-## Outros projetos
+## Outros projetos selecionados
 
 | Projeto | Competência demonstrada |
 | --- | --- |
 | [De Olho no Deputado](https://github.com/araujovito/de-olho-no-deputado) | Java, Spring Boot, PostgreSQL, Redis, AWS SQS e S3; ingestão de dados públicos |
 | [Capital Allocators Backtest](https://github.com/araujovito/capital-allocators-backtest) | Python, Rust, análise quantitativa e metodologia reproduzível |
-| [Atribuição de Canais](https://github.com/araujovito/atribuicao-canais) | Python, FastAPI, PostgreSQL, modelagem de eventos e análise de dados |
+| [Raio-X Patrimonial](https://github.com/araujovito/raio-x-patrimonial) | Python, TypeScript, Next.js, reconciliação e visualização de dados públicos |
 
 ## Como trabalho
 
 - Documento decisões arquiteturais, limitações e procedimentos de reprodução.
 - Uso ferramentas de IA como apoio ao desenvolvimento e à revisão, validando os resultados com testes e estudando os fundamentos.
 - Mantenho os projetos pessoais separados dos dados e sistemas privados da empresa.
-
-[Todos os repositórios](https://github.com/araujovito?tab=repositories)
 
 ---
 
