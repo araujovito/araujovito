@@ -1,78 +1,75 @@
 # Vitor Barbosa Araujo
 
-**Analista de TI | Backend Java | Estudante de Análise e Desenvolvimento de Sistemas**
+**Analista de TI | Backend Java e Spring Boot**
 
 Rio de Janeiro, Brasil · [Contato](mailto:baraujovitor@gmail.com)
 
-Atuo com suporte de TI, automação de processos e integração de sistemas em uma empresa gráfica. Cursando ADS no Senac, com previsão de conclusão em dezembro de 2027, direciono minha formação para desenvolvimento backend e engenharia de dados.
+Atuo com suporte de TI, automação de processos e integração de sistemas no setor gráfico. Curso Análise e Desenvolvimento de Sistemas no Senac (conclusão prevista em dezembro de 2027) e busco uma oportunidade como desenvolvedor backend júnior.
 
-Nos projetos pessoais, trabalho com problemas de negócio que exigem dados confiáveis, transações consistentes e recuperação de falhas. Registro decisões técnicas, escrevo testes e documento os limites de cada solução. Busco oportunidades de desenvolvimento backend júnior.
-
-**Foco técnico:** Java 21 · Spring Boot · SQL · PostgreSQL · APIs REST · Git · Docker · GitHub Actions · AWS
-
----
+**Foco técnico:** Java 21 · Spring Boot · SQL · PostgreSQL · APIs REST · Docker · GitHub Actions · AWS
 
 ## Projetos em destaque
 
-### 01 · [Carteira Aberta](https://github.com/araujovito/de-olho-no-fundo)
+### [Carteira Aberta](https://github.com/araujovito/de-olho-no-fundo) — dados financeiros e risco de crédito
 
-**Java 21 / Spring Boot / PostgreSQL / Next.js / AWS**
+**Java 21 · Spring Boot · PostgreSQL · Next.js · AWS**
 
-Plataforma independente para analisar carteiras de fundos e risco de crédito a partir de documentos públicos. Integra dados da CVM, rastreia a origem dos indicadores e separa informações confirmadas de lacunas documentais.
+Plataforma independente de análise de fundos, com conciliação de documentos públicos da CVM e rastreabilidade da origem de cada indicador. O recorte publicado inclui 57 nomes de devedores e fundos investidos no RURA11, com referência de outubro de 2026.
 
-- **Engenharia:** ingestão e conciliação de dados, APIs e migrações versionadas com Flyway.
-- **Entrega:** aplicação publicada na AWS, conforme o [histórico de implantação](https://github.com/araujovito/de-olho-no-fundo/blob/main/docs/deploy-aws.md).
-- **Verificação:** [CI de testes e build](https://github.com/araujovito/de-olho-no-fundo/actions/runs/48462940488).
+- Ingestão de documentos, conciliação de posições, migrações Flyway e testes de integração e de mutação.
+- Infraestrutura AWS com Terraform; CI com testes, build e verificações de acessibilidade.
+- [Demonstração publicada](https://dtzljvdhpfcyx.cloudfront.net) · [Arquitetura e decisões](https://github.com/araujovito/de-olho-no-fundo/blob/main/docs/decisoes.md) · [CI](https://github.com/araujovito/de-olho-no-fundo/actions)
 
-### 02 · [Atlas Científico](https://github.com/araujovito/atlas-cientifico)
+### [Atlas Científico](https://github.com/araujovito/atlas-cientifico) — processamento assíncrono de documentos
 
-**Java 21 / Spring Boot / PostgreSQL / Testcontainers**
+**Java 21 · Spring Boot · PostgreSQL · Testcontainers**
 
-Backend para catalogar literatura científica e relacionar resultados a trechos de evidência. O processamento de documentos utiliza uma fila durável no PostgreSQL, com recuperação de tarefas após falhas.
+Backend para catalogar literatura científica e vincular informações a evidências. Implementa fila durável no PostgreSQL, recuperação após interrupções, autorização por recurso e testes de integração.
 
-- **Engenharia:** processamento assíncrono, persistência, idempotência e testes de integração.
-- **Estado:** fluxo local implementado; OCR e extração automática por IA ainda não fazem parte da entrega.
-- **Verificação:** [CI](https://github.com/araujovito/atlas-cientifico/actions/runs/40133966157) · [código e documentação](https://github.com/araujovito/atlas-cientifico).
+- Fluxo local de catálogo, processamento e revisão implementado. OCR e extração automática por IA ainda não fazem parte da entrega.
+- [Decisões técnicas](https://github.com/araujovito/atlas-cientifico/blob/main/docs/decisoes.md) · [CI](https://github.com/araujovito/atlas-cientifico/actions)
 
-### 03 · [Liquidação PIX](https://github.com/araujovito/liquidacao-pix)
+### [Liquidação PIX](https://github.com/araujovito/liquidacao-pix) — consistência e recuperação de falhas
 
-**Go / PostgreSQL / Redis Streams / Docker**
+**Go · PostgreSQL · Redis Streams · Docker**
 
-Simulação de um motor de pagamentos instantâneos com livro-razão de partidas dobradas. O foco é preservar a consistência das transferências aceitas mesmo quando componentes falham.
+Simulação de um motor de pagamentos instantâneos com livro-razão de partidas dobradas, transactional outbox, idempotência, conciliação e testes de concorrência e carga. Não integra o SPI real.
 
-- **Engenharia:** transactional outbox, processamento idempotente, conciliação e auditoria.
-- **Verificação:** [CI](https://github.com/araujovito/liquidacao-pix/actions/runs/39884805718) · demonstração local com `make demo`.
-- **Escopo:** projeto de portfólio, não uma integração com o SPI real.
+- [Contrato OpenAPI](https://github.com/araujovito/liquidacao-pix/blob/main/docs/openapi.yaml) · [Testes de carga](https://github.com/araujovito/liquidacao-pix/blob/main/docs/carga.md) · [CI](https://github.com/araujovito/liquidacao-pix/actions)
+- Demonstração local: `make demo`.
 
----
+### [Hub de Integrações](https://github.com/araujovito/hub-integracoes) — integração confiável entre sistemas
 
-## Outros projetos selecionados
+**TypeScript · PostgreSQL · Redis Streams · Docker**
 
-| Projeto | O que demonstra | Tecnologias |
-| :--- | :--- | :--- |
-| [Hub de Integrações](https://github.com/araujovito/hub-integracoes) | Webhooks assinados, entrega assíncrona, deduplicação e observabilidade | TypeScript, PostgreSQL, Redis |
-| [Atribuição de Canais](https://github.com/araujovito/atribuicao-canais) | Pipeline de eventos, SQL, modelos de atribuição e análise de incrementalidade | Python, FastAPI, PostgreSQL |
-| [Raio-X Patrimonial](https://github.com/araujovito/raio-x-patrimonial) | Pipeline de dados públicos do TSE, reconciliação e visualização interativa | Python, TypeScript, Next.js |
-| [Credit Radar](https://github.com/araujovito/credit-radar) | Análise de crédito e rastreabilidade documental | Java, Python |
+Recebe pedidos via webhooks assinados (HMAC), persiste eventos com idempotência e entrega-os de forma assíncrona a um ERP simulado, com retentativas, dead letters e observabilidade.
 
-[Ver todos os repositórios](https://github.com/araujovito?tab=repositories)
+- [Modelo de ameaças](https://github.com/araujovito/hub-integracoes/blob/main/docs/modelo-de-ameacas.md) · [Decisões técnicas](https://github.com/araujovito/hub-integracoes/blob/main/docs/decisoes.md) · [CI](https://github.com/araujovito/hub-integracoes/actions)
+
+## Outros projetos
+
+| Projeto | Competência demonstrada |
+| --- | --- |
+| [De Olho no Deputado](https://github.com/araujovito/de-olho-no-deputado) | Java, Spring Boot, PostgreSQL, Redis, AWS SQS e S3; ingestão de dados públicos |
+| [Capital Allocators Backtest](https://github.com/araujovito/capital-allocators-backtest) | Python, Rust, análise quantitativa e metodologia reproduzível |
+| [Atribuição de Canais](https://github.com/araujovito/atribuicao-canais) | Python, FastAPI, PostgreSQL, modelagem de eventos e análise de dados |
 
 ## Como trabalho
 
-- Prefiro soluções reproduzíveis, com dados de teste, documentação e instruções de execução.
-- Uso ferramentas de IA como apoio ao desenvolvimento e à revisão, com foco em entender as decisões, validar o comportamento e estudar os fundamentos envolvidos.
-- Mantenho projetos de portfólio separados dos dados e sistemas privados da empresa.
+- Documento decisões arquiteturais, limitações e procedimentos de reprodução.
+- Uso ferramentas de IA como apoio ao desenvolvimento e à revisão, validando os resultados com testes e estudando os fundamentos.
+- Mantenho os projetos pessoais separados dos dados e sistemas privados da empresa.
+
+[Todos os repositórios](https://github.com/araujovito?tab=repositories)
 
 ---
 
 <details>
 <summary><strong>English summary</strong></summary>
 
-I am an IT analyst and a Systems Analysis and Development student in Rio de Janeiro, Brazil. My focus is junior backend development with Java, Spring Boot, SQL and PostgreSQL.
+IT analyst and Systems Analysis and Development student in Rio de Janeiro, Brazil, seeking a junior backend development role focused on Java, Spring Boot, SQL and PostgreSQL.
 
-My selected portfolio includes Carteira Aberta (financial data and credit analysis), Atlas Científico (asynchronous document processing with traceable evidence), and Liquidação PIX (a simulated payment settlement engine). Each repository documents the architecture, implementation status, tests and known limitations.
-
-I use AI-assisted development tools, study the underlying engineering decisions and validate the results with reproducible tests.
+My portfolio focuses on reliable data pipelines, asynchronous processing, financial systems and resilient integrations. Selected projects include Carteira Aberta, Atlas Científico, Liquidação PIX and Hub de Integrações. Each repository documents its architecture, tests and limitations.
 
 Contact: [baraujovitor@gmail.com](mailto:baraujovitor@gmail.com).
 
